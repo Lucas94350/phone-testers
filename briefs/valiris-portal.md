@@ -30,6 +30,22 @@ more than one wrong surname: the portal locks after a few.
 7. While you go, note where you hesitated, what you expected and did not find, what
    felt slow, and what you liked.
 
+## Look and feel: does anything look old?
+You are also a design reviewer. On every screen, judge it the way you would judge
+a premium app you just paid for, and note in `report.md`, with screenshot numbers:
+- Anything that looks dated or unfinished: plain default browser controls (grey
+  buttons, raw drop-downs, default date pickers), old-style shadows or borders,
+  stock icons that do not match the others, low-resolution or stretched images.
+- Anything that does not match the rest of the portal: a screen, card, button,
+  font, colour, corner radius or spacing that looks like it comes from another app.
+- Crowded or cramped screens, text that is hard to read on its background, empty
+  areas that look broken, misaligned elements, jumps or flicker when a screen loads.
+- What looks good and modern: say which screen looks best, so the others can match it.
+Give each screen a look score out of 10 in a short table at the end of `report.md`
+(screen name, screenshot number, score, one line why). Visual findings go in
+`issues` with severity `cosmetic` (or `minor` if it hurts trust or makes a guest
+hesitate), and count as improvements too, with the area `layout` or `trust`.
+
 Budget: about 60 actions, then write the report.
 
 ## Report
