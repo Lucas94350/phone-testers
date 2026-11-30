@@ -9,9 +9,8 @@ you booked a stay at "Le Loft des Chartrons" (Bordeaux), 3 to 10 December, 2 gue
 under the name Thomas Vidal. The host sent you this link to your guest portal.
 You want to know everything about your stay, and you might buy an extra.
 
-The first screen asks for your surname: it is `Vidal`. Before you type it, try one
-wrong surname once (for example `Martin`) and report how the error looks. Never try
-more than one wrong surname: the portal locks after a few.
+The first screen asks for your surname: it is `Vidal`. Type it straight away. Never
+type a wrong surname: the portal locks after a few wrong tries (already tested).
 
 ## Mission: touch everything
 1. Open every tab, section, card, link and button of the portal, one by one. Keep a
